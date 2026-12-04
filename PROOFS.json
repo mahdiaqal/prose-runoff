@@ -1,0 +1,136 @@
+{
+  "network": "StudioNet",
+  "source_commit": "6b16dc5717d595c497c892a04e14216637395686",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0x17EC9B07A6aB336b93C127FF3760371a09A42c72",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [
+        "mahdiaqal/prose-runoff/6b16dc5717d595c497c892a04e14216637395686/fixtures/gallery-election.json",
+        "87786c6b8e51405423410b6448dead9e9a2b77f610b8ad68bd635795dacceaa8"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x14c69b1b038554cee7b2d5cacbb9add0112a896d40a91295913e138f6f9b3558",
+      "receipt": {
+        "hash": "0x14c69b1b038554cee7b2d5cacbb9add0112a896d40a91295913e138f6f9b3558",
+        "address": "0x83D8E3de1Ce8581A9DF10649C76973766199DbA2",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "count",
+      "signer": "0x17EC9B07A6aB336b93C127FF3760371a09A42c72",
+      "nonce": "0x1",
+      "functionName": "count",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x5830b82473b20a563859884142983d7b3af4d2944e8f128bf59937ac52f623ac",
+      "receipt": {
+        "hash": "0x5830b82473b20a563859884142983d7b3af4d2944e8f128bf59937ac52f623ac",
+        "address": "0x83D8E3de1Ce8581A9DF10649C76973766199DbA2",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0x17EC9B07A6aB336b93C127FF3760371a09A42c72",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x83D8E3de1Ce8581A9DF10649C76973766199DbA2",
+  "source": {
+    "address": "0x83D8E3de1Ce8581A9DF10649C76973766199DbA2",
+    "source_match": true,
+    "sha256": "2c2a28b570ab2451d5357364737b34963e4f5408ed2a3fd8e620f9956a46a26a"
+  },
+  "election": {
+    "rankings": [
+      [
+        "MAPS",
+        "TOOLS"
+      ],
+      [
+        "MAPS",
+        "TEXTILES"
+      ],
+      [
+        "MAPS"
+      ],
+      [
+        "MAPS"
+      ],
+      [
+        "TOOLS",
+        "MAPS"
+      ],
+      [
+        "TOOLS"
+      ],
+      [
+        "TOOLS",
+        "TEXTILES"
+      ],
+      [
+        "TEXTILES",
+        "TOOLS"
+      ],
+      [
+        "TEXTILES",
+        "TOOLS",
+        "MAPS"
+      ],
+      []
+    ],
+    "result": {
+      "rounds": [
+        {
+          "active": 9,
+          "eliminated": "TEXTILES",
+          "exhausted": 0,
+          "majority": 5,
+          "newly_exhausted": 0,
+          "totals": {
+            "MAPS": 4,
+            "TEXTILES": 2,
+            "TOOLS": 3
+          },
+          "transfers": {
+            "TOOLS": 2
+          }
+        },
+        {
+          "active": 9,
+          "exhausted": 0,
+          "majority": 5,
+          "totals": {
+            "MAPS": 4,
+            "TOOLS": 5
+          }
+        }
+      ],
+      "status": "ELECTED",
+      "winner": "TOOLS"
+    },
+    "sha256": "87786c6b8e51405423410b6448dead9e9a2b77f610b8ad68bd635795dacceaa8",
+    "source": "{\n  \"choices\": {\n    \"MAPS\": \"The historic maps exhibit\",\n    \"TOOLS\": \"The traditional tools exhibit\",\n    \"TEXTILES\": \"The woven textiles exhibit\"\n  },\n  \"ballots\": [\n    \"My first choice is the historic maps exhibit. Rank the traditional tools exhibit second.\",\n    \"I rank the historic maps exhibit first and the woven textiles exhibit second.\",\n    \"I only rank the historic maps exhibit.\",\n    \"I originally considered the tool collection. My final ballot ranks the historic maps exhibit first and lists no further preferences.\",\n    \"The traditional tools exhibit is my first choice, then the historic maps exhibit.\",\n    \"I rank only the traditional tools exhibit.\",\n    \"Rank the traditional tools first and the woven textiles second.\",\n    \"My first choice is the woven textiles exhibit. If eliminated, my next choice is the traditional tools exhibit.\",\n    \"I rank the woven textiles first, the traditional tools second, and the historic maps third.\",\n    \"I explicitly abstain and rank no exhibit.\"\n  ]\n}\n",
+    "url": "https://raw.githubusercontent.com/mahdiaqal/prose-runoff/6b16dc5717d595c497c892a04e14216637395686/fixtures/gallery-election.json"
+  },
+  "verified": true
+}
