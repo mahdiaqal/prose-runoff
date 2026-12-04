@@ -1,0 +1,19 @@
+{
+  "choices": {
+    "MAPS": "The historic maps exhibit",
+    "TOOLS": "The traditional tools exhibit",
+    "TEXTILES": "The woven textiles exhibit"
+  },
+  "ballots": [
+    "My first choice is the historic maps exhibit. Rank the traditional tools exhibit second.",
+    "I rank the historic maps exhibit first and the woven textiles exhibit second.",
+    "I only rank the historic maps exhibit.",
+    "I originally considered the tool collection. My final ballot ranks the historic maps exhibit first and lists no further preferences.",
+    "The traditional tools exhibit is my first choice, then the historic maps exhibit.",
+    "I rank only the traditional tools exhibit.",
+    "Rank the traditional tools first and the woven textiles second.",
+    "My first choice is the woven textiles exhibit. If eliminated, my next choice is the traditional tools exhibit.",
+    "I rank the woven textiles first, the traditional tools second, and the historic maps third.",
+    "I explicitly abstain and rank no exhibit."
+  ]
+}
