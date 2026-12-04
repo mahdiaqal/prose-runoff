@@ -25,12 +25,17 @@ def election(direct_deploy):
     return contract, sys.modules[type(contract._instance).__module__]
 
 
-def mock(vm, rankings, body=BODY):
+def mock(vm, rankings, body=BODY, *, reverse=False):
     vm.clear_mocks()
     vm.mock_web(re.escape(URL) + "$", {
         "method": "GET", "response": {"status": 200, "headers": {}, "body": body},
     })
-    vm.mock_llm(".*PROSE RUNOFF BALLOT TRANSCRIPTION.*", json.dumps({"rankings": rankings}))
+    entries = list(enumerate(rankings, 1))
+    if reverse:
+        entries.reverse()
+    vm.mock_llm(".*PROSE RUNOFF BALLOT TRANSCRIPTION.*", json.dumps({
+        "rankings": {str(index): ranking for index, ranking in entries},
+    }))
 
 
 def test_transfer_changes_the_leader(election, direct_vm):
@@ -58,6 +63,8 @@ def test_validator_compares_exact_rankings_and_source(election, direct_vm):
     contract, _ = election
     mock(direct_vm, RANKINGS)
     contract.count()
+    assert direct_vm.run_validator()
+    mock(direct_vm, RANKINGS, reverse=True)
     assert direct_vm.run_validator()
     mock(direct_vm, [["MAPS", "TEXTILES"], *RANKINGS[1:]])
     assert not direct_vm.run_validator()

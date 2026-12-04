@@ -1,0 +1,99 @@
+{
+  "network": "StudioNet",
+  "source_commit": "a247fcc0ee84014114614d7f13595bf60b51248b",
+  "transactions": [
+    {
+      "step": "deploy",
+      "signer": "0xD52894656d7b89435ecE0701611Dd99Ad367ca43",
+      "nonce": "0x0",
+      "functionName": "deploy",
+      "args": [
+        "mahdiaqal/prose-runoff/a247fcc0ee84014114614d7f13595bf60b51248b/fixtures/gallery-election.json",
+        "87786c6b8e51405423410b6448dead9e9a2b77f610b8ad68bd635795dacceaa8"
+      ],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0xb551ee1f68746f321a4c98b796e102ee67627cc0758491ac8cdb827ad3467e53",
+      "receipt": {
+        "hash": "0xb551ee1f68746f321a4c98b796e102ee67627cc0758491ac8cdb827ad3467e53",
+        "address": "0x3c9330d7B2D0CAd35Db3d40A579434FB63986543",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_AGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 3,
+        "validator_execution_seen": true
+      }
+    },
+    {
+      "step": "count",
+      "signer": "0xD52894656d7b89435ecE0701611Dd99Ad367ca43",
+      "nonce": "0x1",
+      "functionName": "count",
+      "args": [],
+      "fee_wei": "78852000002588",
+      "raw_send_started": true,
+      "hash": "0x07ae68a6b5c190f343197f05672da99e3df644e3d315199928c7d08790f1c0d7",
+      "receipt": {
+        "hash": "0x07ae68a6b5c190f343197f05672da99e3df644e3d315199928c7d08790f1c0d7",
+        "address": "0x3c9330d7B2D0CAd35Db3d40A579434FB63986543",
+        "status": "FINALIZED",
+        "execution": "SUCCESS",
+        "consensus": "MAJORITY_DISAGREE",
+        "leader_only": false,
+        "initial_validators": 5,
+        "agree_votes": 1,
+        "validator_execution_seen": true
+      }
+    }
+  ],
+  "test_faucets": [
+    {
+      "address": "0xD52894656d7b89435ecE0701611Dd99Ad367ca43",
+      "verified_balance_wei": "10000000000000000"
+    }
+  ],
+  "address": "0x3c9330d7B2D0CAd35Db3d40A579434FB63986543",
+  "source": {
+    "address": "0x3c9330d7B2D0CAd35Db3d40A579434FB63986543",
+    "source_match": true,
+    "sha256": "498915b7f44c368b0760c0f48c8ab121cf8727b7d014b0958ba2022c5f38d34c"
+  },
+  "post_count_status": "PENDING",
+  "leader_rankings": [
+    [
+      "MAPS",
+      "TOOLS"
+    ],
+    [
+      "MAPS",
+      "TEXTILES"
+    ],
+    [
+      "MAPS"
+    ],
+    [],
+    [
+      "TOOLS",
+      "MAPS"
+    ],
+    [
+      "TOOLS"
+    ],
+    [
+      "TOOLS",
+      "TEXTILES"
+    ],
+    [
+      "TEXTILES",
+      "TOOLS"
+    ],
+    [
+      "TEXTILES",
+      "TOOLS",
+      "MAPS"
+    ],
+    []
+  ]
+}
